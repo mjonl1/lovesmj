@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Butterfly Greeting</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #87ceeb, #ffffff);
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            cursor: pointer;
+        }
+
+        .container {
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 1s forwards 3s;
+        }
+
+        .butterfly {
+            font-size: 80px;
+            position: absolute;
+            left: -100px;
+            animation: flyIn 3s ease-out forwards;
+        }
+
+        @keyframes flyIn {
+            0% {
+                left: -100px;
+                top: 30%;
+            }
+            50% {
+                top: 20%;
+            }
+            100% {
+                left: 50%;
+                top: 40%;
+                transform: translate(-50%, -50%);
+            }
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .hi {
+            font-size: 40px;
+            margin-top: 120px;
+        }
+
+        .continue {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #555;
+        }
+    </style>
+</head>
+<body onclick="continuePage()">
+
+    <div class="butterfly">🦋</div>
+
+    <div class="container">
+        <div class="hi">Hi</div>
+        <div class="continue">Click anywhere to continue</div>
+    </div>
+
+    <script>
+        function continuePage() {
+            document.body.innerHTML = "<h1 style='display:flex;justify-content:center;align-items:center;height:100vh;'>Welcome 🌸</h1>";
+        }
+    </script>
+
+</body>
+</html>
